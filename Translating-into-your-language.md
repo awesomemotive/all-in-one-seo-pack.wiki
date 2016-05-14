@@ -2,6 +2,8 @@ Hi there
 
 Thanks to consider helping us translate the All in One SEO Pack!
 
+### Creating an account
+
 All languages can be found through the following link:
 https://translate.wordpress.org/projects/wp-plugins/all-in-one-seo-pack
 
@@ -13,6 +15,8 @@ You can create an account for WordPress through the following link:
 
 https://wordpress.org/support/register.php
 
+### Translating the plugin
+
 Once logged in, click on the language that needs to be translated.
 
 You’ll notice that certain filters can be applied.
@@ -22,7 +26,7 @@ To translate a string, click on “details”. Enter the translation in the text
 
 The string won’t be exported to the plugin on that moment, a validator still has to proofread each string and check it for errors.
 
-### IMPORTANT
+### Watch out for code
 
 Some text strings contain code (computer language). This **code shouldn’t be translated**, but must remain **intact**. You can transfer the text to the input box and replace the English text with the translation.
 
@@ -36,6 +40,8 @@ Computer code that is used throughout the plugin **can be identified through the
 * %s…_...%s
 
 In most instances, **abbreviations such as PHP, IPTC, etc. should be kept intact** unless there is a specific translation available for that language.
+
+### Work is rewarded
 
 _You can add translations, but validators can also approve them. Want to be a validator and help us out? Please let us know, we will request the GTE’s to do so._
 
