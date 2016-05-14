@@ -2,6 +2,8 @@ Hi there
 
 Thanks to consider helping us translate the All in One SEO Pack!
 
+You can get started with the instructions below.
+
 ### Creating an account
 
 All languages can be found through the following link:
