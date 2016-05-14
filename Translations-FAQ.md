@@ -9,7 +9,7 @@ Computer code that is used throughout the plugin can be identified through the f
 
 In most instances, abbreviations such as PHP, IPTC, etc. should be kept intact unless there is a specific translation available for that language.
 
-**I would like to become a PTE (validator), what should I do?
+**I would like to become a PTE (validator), what should I do?**
 
 Please send an e-mail to abroes@semperfiwebdesign.com. 
 Your WordPress username and native language should be mentioned in the details.
