@@ -1,4 +1,6 @@
-**Which tags/computer language shouldn't be translated?**        Computer code that is used throughout the plugin can be identified through the following tags:
+**Which tags/computer language shouldn't be translated?**
+
+Computer code that is used throughout the plugin can be identified through the following tags:
 
     < p > < /p >
     < strong > < /strong >
