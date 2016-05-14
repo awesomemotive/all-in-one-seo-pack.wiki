@@ -22,7 +22,11 @@ In most instances, abbreviations such as PHP, IPTC, etc. should be kept intact u
 Please send an e-mail to abroes@semperfiwebdesign.com. 
 Your WordPress username and native language should be mentioned in the details.
 
+**I would like to receive a free license for the Pro version. Who should I contact?**
+
+You contributed? Great! You can contact me per e-mail. Your WordPress username and native language should be mentioned in the details. I'll check the work that's been done and send over a license. Thanks for supporting our team!
+
 **Can I check how much strings/words still have to be translated?**
 
-You can ask me to check the numbers. Just send me an e-mail: abroes@semperfiwebdesign.com.
+You can ask me to check the numbers. Just send me an e-mail (see above).
 It's also possible to download the .po file and check it with Poedit Pro.
