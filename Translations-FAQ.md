@@ -1,3 +1,7 @@
+**I do not understand the context or meaning of a string. Help me!**
+
+Woosh, calm down! You can contact me via abroes@semperfiwebdesign.com to ask for some more information or just leave the string blank.
+
 **Which code shouldn't be translated?**
 
 Computer code that is used throughout the plugin can be identified through the following tags:
