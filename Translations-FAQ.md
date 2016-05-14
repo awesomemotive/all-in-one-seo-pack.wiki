@@ -2,6 +2,10 @@
 
 Woosh, calm down! You can contact me via abroes@semperfiwebdesign.com to ask for some more information or just leave the string blank.
 
+**The translation I submitted is wrong. What now?**
+
+No worries. Please submit the correct translation once more. You'll notice that the wrong translation isn't deleted, but our proofreader/validator will compare both submissions and pick the right one. There's no grammar police incoming!
+
 **Which code shouldn't be translated?**
 
 Computer code that is used throughout the plugin can be identified through the following tags:
