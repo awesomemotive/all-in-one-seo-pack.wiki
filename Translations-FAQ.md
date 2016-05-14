@@ -25,8 +25,11 @@ Your WordPress username and native language should be mentioned in the details.
 **What do the colours in the interface mean?**
 
 Good question.
+
 White    -    untranslated string
+
 Orange   -    string has received a translation, but hasn't been validated
+
 Green    -    string is translated and validated
 
 **I would like to receive a free license for the Pro version. Who should I contact?**
