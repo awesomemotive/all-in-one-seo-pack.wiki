@@ -24,6 +24,8 @@ If preferred, click on the “**untranslated**” so the interface shows all str
  
 To translate a string, click on “details”. Enter the translation in the textbox and click on “submit new translation” to submit the string. 
 
+![Screenshot translating interface](http://s32.postimg.org/oy8h6hdkl/image.jpg)
+
 The string won’t be exported to the plugin on that moment, a validator still has to proofread each string and check it for errors.
 
 ### Watch out for code
