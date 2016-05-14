@@ -30,8 +30,8 @@ For example: the English “SFWD Debug Mail From Site %s.” translates to “Co
 
 Computer code that is used throughout the plugin **can be identified through the following tags**:
 
-* <p></p>
-* <strong></strong>
+* <-p></p>
+* <-strong></strong>
 * %s
 * %s…_...%s
 
