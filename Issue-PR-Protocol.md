@@ -17,7 +17,7 @@ Steve-
 
 Ashish-
 * One PR per issue
-* Comments should _always_ be on the issue
+* Comments should _always_ be on the issue unless a _clear cut_ list can be made for comments that can go into a PR. Things such as error in testing (this can also be of many varieties as the error could be specific to the PR or specific to the issue) can go in the PR but things such as detail about the code _related to the issue at large_ should be in the issue. This is the reason I suggest all comments should be on the issue. PR related _temporary_ comments can be deleted from the issue once the issue is closed.
 * Comments about specific lines of code should be added to those lines, not in the main PR screen.
 * Generic comments in the PR only if an issue can have multiple PRs.
 
