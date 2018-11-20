@@ -24,7 +24,7 @@ Ashish-
 Ben-
 
 Issues
-* Assignee: Should remain with assigned person, unless someone else is leading a PR for it.
+* Assignee: Start as unassigned, but should remain with assigned person, unless someone else is leading a PR for it.
 * Reproducing the issue.
 * Line comment: If it is old.
 * Helpful info regarding a conversation; sometimes it's just a status.
