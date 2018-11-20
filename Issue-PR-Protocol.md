@@ -41,3 +41,24 @@ PRs
 Slack
 * Asking about a status of an issue or PR.
 * Credentials & private information is obviously held privately or in a closed group.
+
+Arnaud-
+
+Issues
+*Assignee(s): the person who creates the issue is the issue owner and is responsible to make sure that the issue progresses. Then there's a second assignee who is supposed to work on the issue (development) if the issue owner won't fix it himself.
+
+*The issue is used to describe the issue (problem, conditions, steps to reproduce, etc.) and is not used to discuss PRs.
+*The issue is also used to describe the desired solution/end result.
+
+*The issue is labeled according to the nature of the issue (bug, conflict, enhancement, new feature, etc.).
+*The issue is also labeled according to the priority of the issue (low, medium, high).
+
+PRs
+*Assignees: the person who submits the PR is the PR owner and is responsible to make sure that the PR is followed up on. Then there's a second assignee who is supposed to work on the issue (testing, code review, merging).
+
+*The PR is used to discuss the solution (fix) to the issue.
+*The PR is labeled according to its progress (needs testing, testing completed, needs code review, etc.)
+
+Slack
+*Used to ask about the status of an issue or PR.
+*Used to share private credentials and other sensitive information.
