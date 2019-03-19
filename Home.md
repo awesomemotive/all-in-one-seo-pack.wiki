@@ -1,3 +1,1 @@
-Welcome to the all-in-one-seo-pack wiki!
-
-this is home
+Welcome to the All in One SEO Pack wiki on GitHub!
