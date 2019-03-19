@@ -4,7 +4,7 @@ You can contact me at abroes@semperplugins.com for more information or just leav
 
 **The translation I submitted is wrong. What now?**
 
-No worries. Please submit the correct translation once more. Our Project Translation Editor (PTE) will compare both submissions and pick the right one.
+No worries. Please submit the correct translation. Our Project Translation Editor (PTE) will compare both submissions and pick the right one.
 
 **What shouldn't be translated?**
 
