@@ -1,2 +1,1 @@
-Semper Plugins
-https://semperplugins.com/
+[Semper Plugins](https://semperplugins.com/)
