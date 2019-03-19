@@ -10,10 +10,10 @@ No worries. Please submit the correct translation. Our Project Translation Edito
 
 HTML tags and placeholders that are used throughout the plugin can be identified by the following tags:
 
-    `<p> </p>`
-    `<strong> </strong>`
-    `%s`
-    `%s…_...%s`
+    <p> </p>
+    <strong> </strong>
+    %s
+    %s…_...%s
 
 In most instances, abbreviations such as PHP, IPTC, etc. should be kept intact unless there is a specific translation available for that language.
 
