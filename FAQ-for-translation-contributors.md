@@ -1,6 +1,6 @@
 **I do not understand the context or meaning of a string.**
 
-You can contact me at abroes@semperplugins for more information or just leave the string blank for now.
+You can contact me at abroes@semperplugins.com for more information or just leave the string blank for now.
 
 **The translation I submitted is wrong. What now?**
 
@@ -19,7 +19,7 @@ In most instances, abbreviations such as PHP, IPTC, etc. should be kept intact u
 
 **I would like to become a PTE (validator). What should I do?**
 
-Please send me an e-mail at abroes@semperplugins and mention both your WordPress username and the relevant language.
+Please send me an e-mail at abroes@semperplugins.com and mention both your WordPress username and the relevant language.
 
 **What do the colours in the interface mean?**
 
