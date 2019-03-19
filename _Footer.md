@@ -1,1 +1,1 @@
-Semper Plugins / Semper Fi Web Design / Michael Torbert / Steve Mortiboy
+Semper Plugins
