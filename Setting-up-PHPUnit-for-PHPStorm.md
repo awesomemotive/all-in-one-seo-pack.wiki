@@ -51,6 +51,9 @@ If all went well, you should have gotten a pop-up to add a Test Framework after 
 
 You should now be able to run unit tests for All in One SEO Pack by running the Debug Configuration you added earlier.
 
+**Debug All in One SEO Pack during unit tests**
+In order to debug All in One SEO Pack during unit testing, go to **Settings > Language & Frameworks > PHP** and include the path to the repository we downloaded earlier.
+
 **Some useful resources**
 
 * http://www.codetab.org/tutorial/wordpress-plugin-development/unit-test/plugin-unit-testing/  
