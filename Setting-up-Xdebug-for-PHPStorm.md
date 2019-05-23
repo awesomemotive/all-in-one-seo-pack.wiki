@@ -29,7 +29,7 @@ Now click the "Open in Editor" link on the same screen. Note that this isn’t t
 
 If we now run the `php -–version` (`php -v`) command in the CLI (Terminal tab) within PHPStorm, we should see that Xdebug is enabled. 
 
-If nothing is showing up, then you most likely still need to add the path of the active PHP engine to your system variables. If you're not sure how to do this, then refer to [this tutorial](https://docs.telerik.com/teststudio/features/test-runners/add-path-environment-variables).
+If nothing is showing up, then you most likely still need to add the path of the active PHP engine (e.g.: C:\wamp64\bin\php\php7.2.18) to your system variables. If you're not sure how to do this, then refer to [this tutorial](https://docs.telerik.com/teststudio/features/test-runners/add-path-environment-variables).
 
 In order to connect to the "remote" site and debugger, we now only need to add a Debug Configuration. There's two options here:
 
