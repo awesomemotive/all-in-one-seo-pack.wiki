@@ -19,9 +19,7 @@ Our dependencies include the [WordPress Code Sniffer](https://github.com/WordPre
 
 `composer create-project wp-coding-standards/wpcs --no-dev﻿`
 
-We now need to add the "wpcs/vendor/bin" folder as a system variable so we can run `phpcs` commands in the Terminal. If you're not sure how to do this, then refer to [this tutorial](https://docs.telerik.com/teststudio/features/test-runners/add-path-environment-variables).
-
-Example: `c:\wpcs\vendor\squizlabs\php_codesniffer\bin`
+We now need to add the "wpcs/vendor/bin" folder (e.g.: c:\wpcs\vendor\squizlabs\php_codesniffer\bin) as a system variable so we can run `phpcs` commands in the Terminal. If you're not sure how to do this, then refer to [this tutorial](https://docs.telerik.com/teststudio/features/test-runners/add-path-environment-variables).
 
 When we now enter the `phpcs --config-show` into our CLI, we'll see that there's no  known installation path for WordPress Code Sniffer yet. In order to resolve this, run the following command to add a path reference:
 
