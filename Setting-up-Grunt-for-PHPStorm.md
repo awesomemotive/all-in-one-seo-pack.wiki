@@ -1,6 +1,6 @@
 Grunt is a JavaScript task runner that the All in One SEO Pack development team uses to automate a few tasks each time new code is committed. This includes, for example, checking if our code is compliant with WordPress Coding Standards.
 
-You first need to install both Node.js and Composer.
+You first need to install both [node.js](https://nodejs.org/en/download/) and [Composer](https://getcomposer.org/download/).
 
 Official instructions on how to integrate Grunt with PHPStorm can be found here - https://www.jetbrains.com/help/phpstorm/using-grunt-task-runner.html.
 
