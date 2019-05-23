@@ -4,7 +4,7 @@ At the moment of writing this article, WordPress is only compatible with the 7.x
 
 ## Required files
 
-In order to set up PHPUnit for All in One SEO Pack, first download a Subversion (SVN) client such as [TortoiseSVN](https://tortoisesvn.net/downloads.html) and checkout the following repository - https://develop.svn.wordpress.org/trunk/. 
+In order to set up PHPUnit for All in One SEO Pack, first download a Subversion (SVN) client such as [TortoiseSVN](https://tortoisesvn.net/downloads.html) and checkout the following repository - https://develop.svn.wordpress.org/trunk/. Alternatively, you can download the repository via Git here - https://github.com/WordPress/wordpress-develop 
 
 This repository contains most of the files we need to get started and will act as the global installation of PHPUnit for WordPress.
 
