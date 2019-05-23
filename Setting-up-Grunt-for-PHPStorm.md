@@ -23,6 +23,6 @@ We now need to add the "wpcs/vendor/bin" folder (e.g.: c:\wpcs\vendor\squizlabs\
 
 When we now enter the `phpcs --config-show` into our CLI, we'll see that there's no  known installation path for WordPress Code Sniffer yet. In order to resolve this, run the following command to add a path reference:
 
-`phpcs --config-set installed_paths <path to wpcs directory>﻿`
+`phpcs --config-set installed_paths <path to wpcs directory>﻿` (e.g.: C:/wpcs)
 
 Now we should be able to run Grunt tasks by right-clicking the Gruntfile.js file in PHPStorm.
