@@ -6,8 +6,7 @@ Official instructions on how to integrate Grunt with PHPStorm can be found here 
 
 We need to install Grunt both globally and locally for each project as a dependency. In order to this, enter the following commands into the CLI (Terminal tab) within PHPStorm:
 
-1. `npm install -g grunt-cli` (global)
-2. `npm install grunt --save-dev` (local)
+`npm install -g grunt-cli` (global)
 
 Once Grunt has been integrated, we also need to run the following command in order to add all required dependencies. At the moment of writing, these are:
 
