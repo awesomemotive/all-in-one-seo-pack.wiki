@@ -1,9 +1,8 @@
-First, install Node.js and Composer.
+In order to install and run Grunt, two dependencies have to be installed:
 
-Now, install Grunt as a global package using the `npm install -g grunt-cli` command in the CLI. Next, run `npm install` to install all remaining Grunt task packages.
+- https://nodejs.org/en/
+- https://getcomposer.org/doc/00-intro.md
 
-One package that can’t be installed via Node.js Package Manager is WordPress Code Sniffer. Run the following command in a folder where phpcs can be installed – `composer create-project wp-coding-standards/wpcs –-no-dev`
+Once that's done, run the `npm install` command in the terminal. If all goes well, a bunch of packages will be installed. Otherwise you'll want to make sure you've correctly installed Composer and added it to your path.
 
-In order to use phpcs, we need to set it as a path variable. (Windows: search for “System Variables” / MacOS: edit /etc/paths). Once that’s done, you should be able to enter the following command to let phpcs know which configuration file to use – `phpcs –-config-set installed_paths <path to wpcs dir>`
-
-You can now run individual Grunt tasks by entering `grunt <task>` or run the full task suite by running `grunt default`.
+To run Grunt, enter `grunt default` into the terminal. 
