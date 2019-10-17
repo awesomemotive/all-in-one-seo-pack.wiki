@@ -20,6 +20,13 @@
  2) Click the down arrow next to the merge button and select "Create a merge commit".
  3) Make sure the button says "Merge pull request" 
  4) If there are no conflicts, click "Merge pull request". **MUST NOT SAY _SQUASH AND MERGE_**
+ 5) Click "Confirm merge".
+ 6) Click the "Code" tab in the top-left, which should take you to the Master branch.
+ 7) Click "releases" in the middle of the numbers summary row.
+ 8) Click "Draft a new release".
+ 9) Enter the version number for "Tag version" making sure it's using "Target:master".
+ 10) Give the release a name. This can be the version number, descriptive, or another meaningful name to you (ie Jazz musicians for WP releases).
+ 11 )
 
 
 
