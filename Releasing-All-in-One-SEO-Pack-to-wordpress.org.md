@@ -36,10 +36,12 @@
 5) Replace all files/folders.
 
 **Releasing to WordPress.org**
-1) Open the checked out project in a CLI (terminal on Mac OS). You should be in the project's root directory (the one containing trunk, tags, assets, and branches.
-2) Type `svn add --force .` to recursively add all new files/folders. (Future improvement: command to also recursively remove non-existing files/folders.)
-3) 
-
+1) Open the checked out project in a CLI (terminal on Mac OS). You should be in the project's root directory (the one containing trunk, tags, assets, and branches. Type `ls` on Mac OS or `DIR` in Windows to verify you're in the project's root.
+2) Type `svn add --force .` to recursively add all new files/folders. 
+3) Type `svn stat | awk '/^!/ {print $2}' | xargs svn rm --force` to recursively remove non-existing files/folders.
+3) Type `svn diff` and check that the changes are correct for the version.
+4) Type `svn cp trunk tags/x.y.z` where you replace "x.y.z" with the version number.
+5) Type 
 
 
 
@@ -49,7 +51,7 @@ Improvements for later:
 https://help.github.com/articles/creating-releases/
 http://scribu.net/blog/deploying-from-git-to-svn.html?replytocom=5231
 
+Is this an improvement over what we have above to add unversioned files/folders recursively?
 svn stat | awk '/^?/ {print $2}' | xargs svn add > /dev/null 2>&1
-svn stat | awk '/^!/ {print $2}' | xargs svn rm --force
 
 
