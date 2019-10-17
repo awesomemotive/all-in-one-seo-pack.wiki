@@ -50,11 +50,11 @@
 
 
 
-Improvements for later:
-https://help.github.com/articles/creating-releases/
-http://scribu.net/blog/deploying-from-git-to-svn.html?replytocom=5231
+**Improvements for later:**
+1) https://help.github.com/articles/creating-releases/
+2) http://scribu.net/blog/deploying-from-git-to-svn.html?replytocom=5231
 
 Is this an improvement over what we have above to add unversioned files/folders recursively?
-svn stat | awk '/^?/ {print $2}' | xargs svn add > /dev/null 2>&1
+`svn stat | awk '/^?/ {print }' | xargs svn add > /dev/null 2>&1`
 
 
