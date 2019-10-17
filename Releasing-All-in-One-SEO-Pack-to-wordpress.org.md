@@ -8,12 +8,12 @@
 7) Click "Create pull request".
 
 **Final Review in Github:**
-8) Click "Commits" tab and ensure everything looks right for this version at a glance (no extraneous commits that don't belong, no missing commits that should be there).
-9) Click "Files changed" tab and do the same as in #8.
-10) Make sure all checks pass.
+1) Click "Commits" tab and ensure everything looks right for this version at a glance (no extraneous commits that don't belong, no missing commits that should be there).
+2) Click "Files changed" tab and do the same as in #8.
+3) Make sure all checks pass.
 
 ** This needs to be done by a second person**
-11) Review the above steps 8-10 for extraneous commits and no missing commits.
+1) Review the above steps 8-10 for extraneous commits and no missing commits.
 
 **Releasing:**
  ) Make sure today is not Friday (unless it's an urgent release).
