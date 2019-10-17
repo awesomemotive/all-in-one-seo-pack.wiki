@@ -1,3 +1,5 @@
+First make sure to update the [Changelog](https://semperplugins.com/all-in-one-seo-pack-changelog/): 
+
 **Prepping release in Github**
 1) Go to the branch https://github.com/semperfiwebdesign/all-in-one-seo-pack/tree/x.y.z
 2) Change the version in readme.txt and in all three places in all_in_one_seo_pack.php and commit to branch.
@@ -48,7 +50,7 @@
 2) Click update to update to the latest version.
 3) Look around and make sure everything is right. Verify some of the new changes are present, the new version number is correct, etc.
 
-
+Next Step: [Creating All in One SEO Pack Pro](https://github.com/semperfiwebdesign/aioseop-pro/wiki/Creating-new-version-of-All-in-One-SEO-Pack-Pro-for-release)
 
 **Improvements for later:**
 1) https://help.github.com/articles/creating-releases/
