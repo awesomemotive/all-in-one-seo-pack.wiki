@@ -19,7 +19,7 @@
  1) Make sure today is not Friday (unless it's an urgent release).
  2) Click the down arrow next to the merge button and select "Create a merge commit".
  3) Make sure the button says "Merge pull request" 
- 4) If there are no conflicts, click "Merge pull request". 
+ 4) If there are no conflicts, click "Merge pull request". **MUST NOT SAY _SQUASH AND MERGE_**
 
 
 
