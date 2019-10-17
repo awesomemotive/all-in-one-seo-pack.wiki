@@ -31,7 +31,12 @@
 **Prepping WordPress.org release:**
 1) Download the zip by clicking "Source code (zip)" and unzip. Enter the directory in one Finder/Explorer window.
 2) In another folder, you should have the project from wordpress.org checked out via svn. Open the trunk directory in a second Finder/Explorer window.
-3) 
+3) Select and drag all the plugin files/folders from the version download (all-in-one-seo-pack-x.y.z) into trunk/ (make sure there are no non-release files/folders like .github that made their way into the download).
+4) Replace all files/folders.
+
+**Releasing to WordPress.org**
+5) Open the checked out project in a CLI (terminal on Mac OS). You should be in the project's root directory (the one containing trunk, tags, assets, and branches.
+6) Type `svn add --force .`
 
 
 
