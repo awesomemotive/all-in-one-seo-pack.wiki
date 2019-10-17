@@ -1,5 +1,23 @@
-1) 
+**Prepping release in Github**
+1) Go to the branch https://github.com/semperfiwebdesign/all-in-one-seo-pack/tree/x.y.z
+2) Change the version in readme.txt and in all three places in all_in_one_seo_pack.php and commit to branch.
+3) Click "Compare & pull request".
+4) Make sure the source/target branch selector is "base:master <- compare: (release version)". This is important, as the compare branch may not be the one you want if multiple branches exist.
+5) Change the title to "releasing x.y.z" and clear out the body text.
+6) Scroll down and make sure code changes look right at a glance for this version.
+7) Click "Create pull request".
 
+**Final Review:**
+8) Click "Commits" tab and ensure everything looks right for this version at a glance (no extraneous commits that don't belong, no missing commits that should be there). 
+9) Click "Files changed" tab and do the same as in #8.
+10) Make sure all checks pass.
+
+
+
+
+
+**Releasing:**
+ ) Make sure today is not Friday (unless it's an urgent release).
 
 
 
