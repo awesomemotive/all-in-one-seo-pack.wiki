@@ -12,7 +12,7 @@
 2) Click "Files changed" tab and do the same as in #8.
 3) Make sure all checks pass.
 
-** This needs to be done by a second person**
+**This needs to be done by a second person**
 1) Review the above steps 8-10 for extraneous commits and no missing commits.
 
 **Releasing:**
@@ -26,8 +26,12 @@
  8) Click "Draft a new release".
  9) Enter the version number for "Tag version" making sure it's using "Target:master".
  10) Give the release a name. This can be the version number, descriptive, or another meaningful name to you (ie Jazz musicians for WP releases).
- 11 )
+ 11) Click "Publish release".
 
+**Prepping WordPress.org release:**
+1) Download the zip by clicking "Source code (zip)" and unzip. Enter the directory in one Finder/Explorer window.
+2) In another folder, you should have the project from wordpress.org checked out via svn. Open the trunk directory in a second Finder/Explorer window.
+3) 
 
 
 
