@@ -39,11 +39,14 @@
 1) Open the checked out project in a CLI (terminal on Mac OS). You should be in the project's root directory (the one containing trunk, tags, assets, and branches. Type `ls` on Mac OS or `DIR` in Windows to verify you're in the project's root.
 2) Type `svn add --force .` to recursively add all new files/folders. 
 3) Type `svn stat | awk '/^!/ {print $2}' | xargs svn rm --force` to recursively remove non-existing files/folders.
-3) Type `svn diff` and check that the changes are correct for the version.
-4) Type `svn cp trunk tags/x.y.z` where you replace "x.y.z" with the version number.
-5) Type 
+4) Type `svn diff` and check that the changes are correct for the version.
+5) Type `svn cp trunk tags/x.y.z` where you replace "x.y.z" with the version number.
+6) Type `svn ci -m 'releasing version x.y.z'`.
 
-
+**Verify release on a test site**
+1) Open a website with All in One SEO Pack core from wordpress.org installed.
+2) Click update to update to the latest version.
+3) Look around and make sure everything is right. Verify some of the new changes are present, the new version number is correct, etc.
 
 
 
