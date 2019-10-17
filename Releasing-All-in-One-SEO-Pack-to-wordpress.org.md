@@ -8,7 +8,7 @@
 7) Click "Create pull request".
 
 **Final Review in Github:**
-8) Click "Commits" tab and ensure everything looks right for this version at a glance (no extraneous commits that don't belong, no missing commits that should be there). 
+8) Click "Commits" tab and ensure everything looks right for this version at a glance (no extraneous commits that don't belong, no missing commits that should be there).
 9) Click "Files changed" tab and do the same as in #8.
 10) Make sure all checks pass.
 
