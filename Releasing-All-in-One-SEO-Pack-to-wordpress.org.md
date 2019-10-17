@@ -9,7 +9,7 @@
 
 **Final Review in Github:**
 1) Click "Commits" tab and ensure everything looks right for this version at a glance (no extraneous commits that don't belong, no missing commits that should be there).
-2) Click "Files changed" tab and do the same as in #8.
+2) Click "Files changed" tab and do the same as in #1.
 3) Make sure all checks pass.
 
 **This needs to be done by a second person**
