@@ -1,4 +1,5 @@
-First make sure to update the [Changelog](https://semperplugins.com/all-in-one-seo-pack-changelog/): 
+First make sure to update the [Changelog](https://semperplugins.com/all-in-one-seo-pack-changelog/).
+Next, go through the steps below and document/mention each major step in Slack. 
 
 **Prepping release in Github**
 1) Go to the branch https://github.com/semperfiwebdesign/all-in-one-seo-pack/tree/x.y.z
