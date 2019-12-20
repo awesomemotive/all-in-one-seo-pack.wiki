@@ -16,7 +16,7 @@ Next, go through the steps below and document/mention each major step in Slack.
 3) Make sure all checks pass.
 
 **This needs to be done by a second person**
-1) Review the above steps 1-3 "Final Review in Github" for extraneous commits and no missing commits.
+1) Review the above steps 1-3 "Final Review in Github" for extraneous commits and no missing commits and that all checks pass.
 
 **Releasing:**
  1) Make sure today is not Friday (unless it's an urgent release).
